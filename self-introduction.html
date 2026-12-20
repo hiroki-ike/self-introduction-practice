@@ -31,12 +31,12 @@
     <h2>お問い合わせ</h2>
     <form action="/submit" method="POST">
         <div>
-            <label for="username" required>お名前:</label>
-            <input type="text" name="username" required>
+            <label for="username">お名前:</label>
+            <input type="text" id="username" name="name" required>
         </div>
         <div>
             <label for="contact-category">お問い合わせ種別</label>
-            <select name="contact-category" id="category">
+            <select id="contact-category" name="category">
                 <option value="">-- 選択してください --</option>
                 <option value="inquiry">一般的なお問い合わせ</option>
                 <option value="opinion">ご意見・ご要望</option>
@@ -44,7 +44,7 @@
         </div>
         <div>
             <label for="contact-message">お問い合わせ内容</label>
-            <textarea name="contact-message" id="message" rows="5" required></textarea>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
         </div>
         <div>
             <button type="submit">送信</button>
